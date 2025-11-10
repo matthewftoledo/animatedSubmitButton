@@ -1,14 +1,12 @@
-const { delay } = require("lodash");
-
 var basicTimeline = anime.timeline({
-    autoplay: folse
+    autoplay: false
 });
 
-var pathEls = $('.check');
+var pathEls = document.querySelectorAll('.check');
 for (var i = 0; i < pathEls.length; i++) {
-    var pathEls = pathEls[i];
-    var offset = anime.setDashoffset(pathEls);
-    pathEls.setAttribute('stroke-dashoffset');
+    var pathEl = pathEls[i];
+    var offset = anime.setDashoffset(pathEl);
+    pathEl.setAttribute('stroke-dashoffset', offset);
 }
 
 basicTimeline
